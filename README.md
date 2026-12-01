@@ -15,6 +15,8 @@ Battery statistics since unplugging, inside Settings → Battery.
 Requires a rootless jailbreak. Currently supported on **iOS 17.1.1**; tested on iPhone 15 Pro.
 System accounting can update with a delay; unavailable measurements are shown explicitly.
 
+[Download the installable package](https://github.com/twomee/ios-extend-battery-release/releases/latest).
+
 ## Build
 
 Requires macOS, Xcode and [Theos](https://theos.dev/).
@@ -28,6 +30,7 @@ The installable `.deb` is generated in `producerprobe/packages/`. Install it wit
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and local checks.
+See the [maintainer guide](MAINTAINERS.md) for the source map, release process and open work.
 Help improve or add a language: [translation guide](TRANSLATING.md).
 
 ## License
