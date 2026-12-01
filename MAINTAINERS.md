@@ -2,6 +2,8 @@
 
 Start from the public repository's `main` and read [CONTRIBUTING.md](CONTRIBUTING.md) for setup and validation. iOSExtendBattery adds a **Since Unplugged** view to Settings → Battery. The current release is [v0.2.24](https://github.com/twomee/ios-extend-battery-release/releases/tag/v0.2.24).
 
+If your checkout predates the documentation history rewrite, use a fresh clone for new contributions. Reapply any local changes on a new branch from the current `main`.
+
 ## Build and release
 
 - Build the shipping rootless package from [producerprobe](producerprobe/Makefile) using `THEOS="$HOME/theos" make -C producerprobe package FINALPACKAGE=1`. The [top-level Makefile](Makefile) builds the historical prototype.
